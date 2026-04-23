@@ -1,116 +1,131 @@
 # 📊 Market Intelligence Dashboard
 
-A production-quality stock market analysis dashboard built with **Python + Streamlit**.  
-Analyse individual stocks, assess portfolio risk, and uncover diversification opportunities — all in an interactive dark-mode UI.
+🔗 **Live Demo:** https://market-intelligence-dashboard-dcqngc7ukjbugpmgpgqqgz.streamlit.app/
 
 ---
 
-## 🚀 Features
+## 🚀 Overview
 
-| Module | What it does |
-|---|---|
-| **Market Overview** | Price trends, candlesticks, daily/cumulative returns, benchmark comparison, KPI cards |
-| **Risk Analysis** | Volatility, Sharpe ratio, max drawdown, risk-vs-return scatter, drawdown timeline |
-| **Correlation & Diversification** | Seaborn heatmap, high-correlation pairs, automated diversification insights |
-| **Trend Analysis** | MA 20 / MA 50 overlays, Golden Cross & Death Cross detection with signal markers |
-| **Portfolio Simulator** | Weight sliders, portfolio KPIs, benchmark comparison, Monte Carlo efficient frontier |
-| **Smart Insights** | Automated text insights summarising risk, diversification, and performance |
+An interactive financial analytics dashboard that provides **market insights, risk analysis, and portfolio evaluation** using real-time stock data.
 
----
+This project demonstrates the ability to:
 
-## 🗂️ Project Structure
-
-```
-market-intelligence-dashboard/
-│
-├── src/
-│   ├── __init__.py
-│   ├── data_loader.py      # yfinance fetching, derived series
-│   ├── analysis.py         # financial computations (metrics, signals, insights)
-│   ├── visualization.py    # Plotly & Seaborn chart builders
-│   └── portfolio.py        # weight helpers, Monte Carlo
-│
-├── app.py                  # Streamlit entry point
-├── requirements.txt
-└── README.md
-```
+* analyze financial data
+* build interactive dashboards
+* generate actionable insights from raw data
 
 ---
 
-## ⚙️ Quick Start
+## ✨ Features
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/<your-username>/market-intelligence-dashboard.git
-cd market-intelligence-dashboard
-```
+### 📈 Market Overview
 
-### 2. Create a virtual environment
-```bash
-python -m venv venv
-# Windows
-venv\Scripts\activate
-# macOS / Linux
-source venv/bin/activate
-```
-
-### 3. Install dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the dashboard
-```bash
-streamlit run app.py
-```
-
-The app opens automatically at **http://localhost:8501**.
+* Multi-stock price comparison
+* Candlestick charts
+* Daily & cumulative returns
+* Benchmark comparison (NIFTY 50 / S&P 500/ NASDAQ)
+* KPI metrics: Return, Volatility, Sharpe Ratio
 
 ---
 
-## 🎮 Usage
+### 📉 Risk Analysis
 
-1. **Enter tickers** in the sidebar (comma-separated, e.g. `AAPL, MSFT, INFY.NS`)
-2. **Choose time period** (1 Month → 5 Years)
-3. **Select benchmark** (S&P 500, NIFTY 50, NASDAQ)
-4. Click **🔄 Fetch Data**
-5. Explore the six analysis tabs
-
-> **Indian stocks**: append `.NS` for NSE (e.g. `RELIANCE.NS`, `TCS.NS`, `INFY.NS`)
+* Volatility calculation
+* Risk vs Return scatter plot
+* Sharpe ratio comparison
+* Identification of best risk-adjusted stock
 
 ---
 
-## 📐 Financial Formulas Used
+### 🔗 Correlation & Diversification
 
-| Metric | Formula |
-|---|---|
-| Annualised Volatility | `σ_daily × √252` |
-| Sharpe Ratio | `(R_p - R_f) / σ_p × √252` |
-| Max Drawdown | `min((P_t - peak_t) / peak_t)` |
-| Portfolio Return | `Σ w_i × R_i` |
-| Cumulative Return | `∏(1 + r_t) - 1` |
+* Correlation heatmap
+* Identification of highly correlated assets
+* Diversification insights
+
+---
+
+### 📊 Trend Analysis
+
+* Moving averages (20-day, 50-day)
+* Golden Cross / Death Cross signals
+* Buy/Sell markers on charts
+
+---
+
+### 🧠 Portfolio Simulator
+
+* Custom weight allocation
+* Portfolio return, volatility, Sharpe ratio
+* Benchmark comparison
+
+---
+
+### 🤖 Smart Insights
+
+* Automated text-based insights
+* Highlights risk, return, and diversification patterns
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Data**: `yfinance`, `pandas`, `numpy`
-- **Charts**: `plotly`, `seaborn`, `matplotlib`
-- **UI**: `streamlit`
+* **Python**
+* **Pandas, NumPy** (data processing)
+* **Matplotlib, Seaborn** (visualization)
+* **Plotly** (interactive charts)
+* **Streamlit** (dashboard UI)
+* **yfinance** (data source)
 
 ---
 
-## 📄 Disclaimer
+## 📂 Project Structure
 
-This dashboard is for **educational and portfolio-demonstration purposes only**.  
-It is **not** financial advice. Always consult a qualified financial advisor before making investment decisions.
+```
+market-intelligence-dashboard/
+│
+├── src/
+│   ├── data_loader.py
+│   ├── analysis.py
+│   ├── visualization.py
+│   ├── portfolio.py
+│
+├── app.py
+├── requirements.txt
+├── README.md
+```
 
 ---
 
-## 🤝 Contributing
+## ⚙️ Run Locally
 
-Pull requests are welcome. For major changes, please open an issue first.
+```bash
+git clone https://github.com/AadyaTrivedi/market-intelligence-dashboard.git
+cd market-intelligence-dashboard
 
-## 📝 License
+python3 -m venv venv
+source venv/bin/activate
 
-MIT
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+---
+
+## 💡 Key Learnings
+
+* Financial data analysis using Python
+* Building interactive dashboards with Streamlit
+* Risk-return modeling and portfolio analytics
+* Translating data into business insights
+
+---
+
+## 📌 Future Improvements
+
+* Add news sentiment analysis
+* Implement portfolio optimization (efficient frontier)
+* Enhance UI/UX with advanced styling
+* Add export/download reports
+
+
